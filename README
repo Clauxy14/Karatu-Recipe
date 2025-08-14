@@ -1,0 +1,21 @@
+# Recipe Webpage Assignment
+
+## Overview
+This project is a simple recipe webpage built using **HTML** to demonstrate understanding of basic HTML structure, elements, and formatting. It features a complete recipe of my choice, including details, ingredients, instructions, and images.
+
+## Learning Objectives
+By completing this project, I demonstrated my ability to:
+- Create a properly structured HTML document.
+- Use heading elements to organize content hierarchically.
+- Format text using paragraphs and text formatting tags.
+- Create both ordered and unordered lists.
+- Insert and format images with proper attributes.
+- Use semantic HTML elements appropriately.
+
+## Features
+- **Header Section** with recipe name and short description.
+- **Recipe Details** such as preparation time, cooking time, servings, and difficulty level.
+- **Ingredients List** using an unordered list.
+- **Instructions** using an ordered list with clear step-by-step directions.
+- **Additional Tips/Notes** section for extra guidance.
+- **Image of the Dish** with descriptive alt text for accessibility.
